@@ -54,7 +54,7 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 ### Panel Pemilik
 - Dashboard statistik: jumlah kost, kamar tersedia, booking baru, pendapatan.
 - Grafik pendapatan 6 bulan dan pendapatan per kost (CSS bar/progress chart).
-- **CRUD Kost**: tambah, lihat, edit, hapus listing. unggah hingga 5 foto per kost;
+- **CRUD Kost**: tambah, lihat, edit, hapus listing. unggah hingga 5 foto per kost
   pilih titik lokasi dengan klik/geser pin pada peta atau input koordinat manual, serta opsi gunakan geolokasi. status verifikasi admin.
 - Booking masuk: konfirmasi pembayaran, tolak, atau tandai selesai.
 - Ulasan: melihat, membalas, dan melaporkan ulasan ke admin.
