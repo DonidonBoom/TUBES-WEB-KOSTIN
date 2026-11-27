@@ -105,7 +105,7 @@ final/
 │   ├── avatars/
 │   └── kost/
 ├── xhtml/
-│   └── tentang-isi.xhtml/
+    └── tentang-isi.xhtml/
 ```
 
 Semua halaman yang menghasilkan HTML menggunakan `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" ...>`
