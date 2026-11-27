@@ -1,7 +1,5 @@
 -- ============================================================
--- Kost.In - Database MySQL / MariaDB
--- Impor melalui phpMyAdmin (tab Import) atau:
---   mysql -u root -p < database.sql
+-- Kost.In - Database MySQL
 -- ============================================================
 CREATE DATABASE IF NOT EXISTS kostin CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE kostin;
