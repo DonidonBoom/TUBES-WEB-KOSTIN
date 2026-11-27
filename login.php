@@ -66,7 +66,6 @@ include __DIR__ . '/header.php';
           <a class="btn btn-outline btn-sm" href="<?= e(url('login.php?as=pemilik')) ?>">Pemilik</a>
           <a class="btn btn-outline btn-sm" href="<?= e(url('login.php?as=pencari')) ?>">Pencari</a>
         </div>
-        <p class="muted small">Semua akun demo memakai password: <b>password</b><br />Admin: admin@kostin.id &middot; Pemilik: sari@email.com &middot; Pencari: diptuy@email.com</p>
       </div>
     </div>
   </div>
