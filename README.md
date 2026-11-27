@@ -1,7 +1,7 @@
 # Kost.In — Aplikasi Pencarian & Booking Kost
 
-Aplikasi web **Kost.In** yang direvisi dari template Figma menjadi aplikasi dinamis.
-Backend **PHP murni (tanpa framework)**, antarmuka **XHTML 1.0 Transitional**, **CSS**, dan **JavaScript** tanpa library eksternal.
+Aplikasi web **Kost.In** 
+Backend **PHP murni**, antarmuka **XHTML 1.0 Transitional**, **CSS**, dan **JavaScript**
 
 ## Kebutuhan
 
@@ -10,23 +10,6 @@ Backend **PHP murni (tanpa framework)**, antarmuka **XHTML 1.0 Transitional**, *
 - Apache (XAMPP, Laragon, WAMP) atau web server lain yang menjalankan PHP.
 - Browser modern dengan dukungan JavaScript dan Geolocation API.
 - Koneksi internet saat memakai peta interaktif (Leaflet dan tile OpenStreetMap dimuat dari CDN).
-
-## Cara Memasang
-
-1. Salin seluruh isi folder `final` ke direktori web server, misalnya:
-   `C:\xampp\htdocs\kostin\`
-2. Jalankan **Apache** dan **MySQL**.
-3. Buka phpMyAdmin, pilih tab **Import**, lalu impor file `database.sql`.
-   File ini membuat database `kostin`, seluruh tabel, dan data demo.
-4. Sesuaikan `config.php` bila perlu:
-   - `DB_HOST`, `DB_NAME`, `DB_USER`, `DB_PASS`
-   - `BASE_URL` hanya perlu diisi manual jika deteksi otomatis gagal
-     (contoh: `define('BASE_URL', '/kostin');`).
-5. Pastikan folder `uploads/` dapat ditulis oleh PHP (Linux: `chmod -R 775 uploads`).
-6. Buka `http://localhost/kostin/` di browser.
-
-> Jika aplikasi dijalankan langsung dari folder `final`, sesuaikan URL menjadi
-> `http://localhost/final/`.
 
 ## Akun Demo
 
