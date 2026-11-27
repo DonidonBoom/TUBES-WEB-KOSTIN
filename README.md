@@ -7,9 +7,9 @@ Backend **PHP murni**, antarmuka **XHTML 1.0 Transitional**, **CSS**, dan **Java
 
 - PHP 7.4 atau lebih baru (disarankan PHP 8.x) dengan ekstensi `pdo_mysql`, `mbstring`, dan `fileinfo`.
 - MySQL 5.7+ / MariaDB 10.3+.
-- Apache (XAMPP, Laragon, WAMP) atau web server lain yang menjalankan PHP.
-- Browser modern dengan dukungan JavaScript dan Geolocation API.
-- Koneksi internet saat memakai peta interaktif (Leaflet dan tile OpenStreetMap dimuat dari CDN).
+- Apache (XAMPP).
+- Browser modern dengan dukungan JavaScript dan Geolocation.
+- Koneksi internet saat memakai peta interaktif (Leaflet dan tile OpenStreetMap).
 
 ## Akun Demo
 
