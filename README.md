@@ -44,7 +44,7 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 - Pengurutan berdasarkan popularitas, harga, dan **jarak terdekat**.
 - **Geolokasi**: tombol "Gunakan lokasi saya" memakai `navigator.geolocation`,
   lalu menghitung jarak dengan rumus Haversine dan mengurutkan hasil terdekat.
-- Peta lokasi memakai **OpenStreetMap embed** (tanpa API key).
+- Peta lokasi memakai **OpenStreetMap embed**.
 - Detail kost: galeri foto/ilustrasi, fasilitas, deskripsi, peta, dan ulasan.
 - Favorit per akun dengan tombol hati (AJAX, `fav.php`).
 - Booking dengan perhitungan total otomatis (harga × durasi + biaya layanan),
@@ -54,8 +54,8 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 ### Panel Pemilik
 - Dashboard statistik: jumlah kost, kamar tersedia, booking baru, pendapatan.
 - Grafik pendapatan 6 bulan dan pendapatan per kost (CSS bar/progress chart).
-- **CRUD Kost**: tambah, lihat, edit, hapus listing; unggah hingga 5 foto per kost;
-  pilih titik lokasi dengan klik/geser pin pada peta atau input koordinat manual, serta opsi gunakan geolokasi; status verifikasi admin.
+- **CRUD Kost**: tambah, lihat, edit, hapus listing. unggah hingga 5 foto per kost;
+  pilih titik lokasi dengan klik/geser pin pada peta atau input koordinat manual, serta opsi gunakan geolokasi. status verifikasi admin.
 - Booking masuk: konfirmasi pembayaran, tolak, atau tandai selesai.
 - Ulasan: melihat, membalas, dan melaporkan ulasan ke admin.
 
@@ -102,8 +102,10 @@ final/
 ├── js/
 │   └── app.js
 └── uploads/
-    ├── avatars/
-    └── kost/
+│   ├── avatars/
+│   └── kost/
+├── xhtml/
+│   └── tentang-isi.xhtml/
 ```
 
 Semua halaman yang menghasilkan HTML menggunakan `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" ...>`
@@ -115,15 +117,15 @@ dan elemen XHTML (atribut selalu diberi nilai, tag kosong ditutup `/>`).
 - **CSRF token** pada semua form POST dan endpoint favorit.
 - Escaping output dengan `htmlspecialchars(..., ENT_QUOTES, 'UTF-8')`.
 - Validasi tipe dan ukuran file upload menggunakan `getimagesize()` dan batas 2 MB.
-- Nama file upload dibuat acak; file lama dihapus saat diganti.
+- Nama file upload dibuat acak. file lama dihapus saat diganti.
 - Session cookie `HttpOnly`, `SameSite=Lax`, dan `Secure` otomatis saat HTTPS.
 - Redirect `next` dibatasi agar hanya menuju halaman `.php` internal.
 
 ## Catatan Pengembangan
 
-- Tidak ada framework atau Composer. Peta pemilihan lokasi memakai Leaflet dari CDN; tile peta berasal dari OpenStreetMap.
+- Tidak ada framework atau Composer. Peta pemilihan lokasi memakai Leaflet dari CDN. tile peta berasal dari OpenStreetMap.
 - Ikon memakai inline SVG; ilustrasi kamar dibuat dengan CSS.
-- Font Poppins dimuat dari Google Fonts; jika offline, browser memakai font sistem.
+- Font Poppins dimuat dari Google Fonts. jika offline, browser memakai font sistem.
 - Data demo sudah mencakup kost, booking, ulasan, favorit, dan log aktivitas.
 - Untuk menguji ulang dari awal, impor ulang `database.sql` (tabel akan dibuat ulang).
 
@@ -154,7 +156,7 @@ Catatan:
 ### Perbaikan bug tambahan
 - Tombol **Mengerti** pada popup flash dapat menutup popup secara langsung; popup juga tetap dapat ditutup dengan klik area luar atau tombol Escape.
 - Konfirmasi ditampilkan sebelum logout pada navigasi publik maupun dashboard.
-- Email kontak default dan email lama `halo@kostin.id` diarahkan ke `psdonix4@gmail.com`; email khusus yang disimpan admin tetap dipakai.
+- Email kontak default dan email lama `halo@kostin.id` diarahkan ke `psdonix4@gmail.com` email khusus yang disimpan admin tetap dipakai.
 - Tombol lonceng admin dan menu Notifikasi diarahkan ke `notifikasi.php`.
 - Form kost menyediakan peta interaktif: klik peta untuk menaruh pin, geser pin, atau isi latitude/longitude manual.
-- Foto yang dipilih dapat dihapus dari daftar sebelum submit; galeri dibatasi maksimal 5 foto total per kost.
+- Foto yang dipilih dapat dihapus dari daftar sebelum submit, galeri dibatasi maksimal 5 foto total per kost.
