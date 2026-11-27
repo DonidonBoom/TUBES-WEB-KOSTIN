@@ -124,7 +124,7 @@ dan elemen XHTML (atribut selalu diberi nilai, tag kosong ditutup `/>`).
 ## Catatan Pengembangan
 
 - Tidak ada framework atau Composer. Peta pemilihan lokasi memakai Leaflet dari CDN. tile peta berasal dari OpenStreetMap.
-- Ikon memakai inline SVG; ilustrasi kamar dibuat dengan CSS.
+- Ikon memakai inline SVG. ilustrasi kamar dibuat dengan CSS.
 - Font Poppins dimuat dari Google Fonts. jika offline, browser memakai font sistem.
 - Data demo sudah mencakup kost, booking, ulasan, favorit, dan log aktivitas.
 - Untuk menguji ulang dari awal, impor ulang `database.sql` (tabel akan dibuat ulang).
