@@ -110,9 +110,9 @@ Gunakan kredensial berikut untuk menguji alur aplikasi sesuai masing-masing pera
 Klik bagian di bawah ini untuk melihat susunan lengkap direktori dan arsitektur file proyek:
 
 <details>
-<summary><b>📂 Klik untuk membuka struktur direktori <code>final/</code></b></summary>
+<summary><b>📂 Klik untuk membuka struktur direktori <code>TubesPWD_A_2/</code></b></summary>
 
-    final/
+    TubesPWD_A_2/
     ├── config.php                        # Konfigurasi database & konstanta aplikasi
     ├── functions.php                     # Helper inti, autentikasi, upload, render komponen
     ├── database.sql                      # Skema database & data awal (seeder demo)
