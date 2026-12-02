@@ -28,8 +28,8 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 ### Autentikasi & Akun
 - Registrasi dengan pilihan peran **Pencari Kost** atau **Pemilik Kost**.
 - Deteksi duplikat **username** dan **email** secara langsung saat mengisi form.
-- Password disimpan menggunakan `password_hash()` (bcrypt) dan diverifikasi dengan `password_verify()`.
-- Login menggunakan email **atau** username, opsi *Remember Me*, dan logout aman (POST + CSRF).
+- Password disimpan menggunakan dan diverifikasi.
+- Login menggunakan email **atau** username, opsi *Remember Me*, dan logout aman.
 - Halaman lupa password berisi panduan menghubungi admin.
 - Proteksi halaman berdasarkan peran: `pencari`, `pemilik`, `admin`.
 
