@@ -71,22 +71,22 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 
 ```
 final/
-├── config.php                         # Konfigurasi database & aplikasi
-├── functions.php                      # Helper inti, auth, upload, render kartu
-├── database.sql                       # Skema + data demo
-├── header.php / footer.php            # Layout publik (XHTML)
-├── dash-header.php / dash-footer.php  # Layout dashboard admin & pemilik
-├── index.php                          # Beranda
-├── cari.php                           # Pencarian + filter + geolokasi
-├── detail.php                         # Detail kost, peta, ulasan
-├── booking.php                        # Form booking
-├── sukses.php                         # Konfirmasi booking berhasil
-├── favorit.php                        # Daftar favorit
+├── config.php                                       # Konfigurasi database & aplikasi
+├── functions.php                                    # Helper inti, auth, upload, render kartu
+├── database.sql                                     # Skema + data demo
+├── header.php / footer.php                          # Layout publik (XHTML)
+├── dash-header.php / dash-footer.php                # Layout dashboard admin & pemilik
+├── index.php                                        # Beranda
+├── cari.php                                         # Pencarian + filter + geolokasi
+├── detail.php                                       # Detail kost, peta, ulasan
+├── booking.php                                      # Form booking
+├── sukses.php                                       # Konfirmasi booking berhasil
+├── favorit.php                                      # Daftar favorit
 ├── login.php / daftar.php / logout.php / lupa.php
-├── profil.php                         # Profil + foto + password
-├── pesanan.php                        # Pesanan pencari
-├── check.php                          # cek username/email
-├── fav.php                            # favorit
+├── profil.php                                       # Profil + foto + password
+├── pesanan.php                                      # Pesanan pencari
+├── check.php                                        # cek username/email
+├── fav.php                                          # favorit
 ├── admin.php
 ├── admin-verifikasi.php
 ├── admin-pengguna.php
@@ -97,27 +97,27 @@ final/
 ├── kost-form.php
 ├── booking-masuk.php
 ├── ulasan.php
-├── css-links.php              # Daftar <link> stylesheet (urutan penting!)
-├── css/                       # CSS dipecah per bagian (dimuat berurutan 01 → 19)
-│   ├── 01-base.css            # Variabel :root, reset, tipografi dasar
-│   ├── 02-komponen-umum.css   # Tombol, logo, avatar, navigasi, flash, toast
-│   ├── 03-beranda.css         # Hero, ilustrasi kamar, kategori, kartu kost, "kenapa"
-│   ├── 04-footer-form.css     # Footer, form dasar, chip
-│   ├── 05-cari-detail.css     # Pencarian, breadcrumb, halaman detail
-│   ├── 06-booking-auth.css    # Booking, sukses, login/daftar
-│   ├── 07-panel-tabel.css     # Panel & profil, tabel, badge
-│   ├── 08-dashboard.css       # Dashboard, tab, panel dashboard, form kost
-│   ├── 09-responsif.css       # Media query utama + animasi masuk
-│   ├── 10-notif-modal.css     # Lonceng notifikasi, modal flash
-│   ├── 11-beranda-lanjutan.css# Slider, showcase, statistik, langkah, CTA, filter harga
-│   ├── 12-detail-lanjutan.css # Galeri detail, kartu pemilik
-│   ├── 13-pesanan.css         # Halaman pesanan
-│   ├── 14-upload-aksi.css     # Crop foto, upload, aksi booking pemilik
-│   ├── 15-notif-sukses.css    # Halaman notifikasi, sukses booking
-│   ├── 16-tentang.css         # Tentang Kami
-│   ├── 17-invoice.css         # E-Invoice / cetak
-│   ├── 18-responsif-lanjutan.css # Media query komponen baru
-│   └── 19-peta.css            # Peta interaktif & tombol lokasi
+├── css-links.php                                     # Daftar <link> stylesheet (urutan penting!)
+├── css/                                              # CSS dipecah per bagian (dimuat berurutan 01 → 19)
+│   ├── 01-base.css                                   # Variabel :root, reset, tipografi dasar
+│   ├── 02-komponen-umum.css                          # Tombol, logo, avatar, navigasi, flash, toast
+│   ├── 03-beranda.css                                # Hero, ilustrasi kamar, kategori, kartu kost, "kenapa"
+│   ├── 04-footer-form.css                            # Footer, form dasar, chip
+│   ├── 05-cari-detail.css                            # Pencarian, breadcrumb, halaman detail
+│   ├── 06-booking-auth.css                           # Booking, sukses, login/daftar
+│   ├── 07-panel-tabel.css                            # Panel & profil, tabel, badge
+│   ├── 08-dashboard.css                              # Dashboard, tab, panel dashboard, form kost
+│   ├── 09-responsif.css                              # Media query utama + animasi masuk
+│   ├── 10-notif-modal.css                            # Lonceng notifikasi, modal flash
+│   ├── 11-beranda-lanjutan.css                       # Slider, showcase, statistik, langkah, CTA, filter harga
+│   ├── 12-detail-lanjutan.css                        # Galeri detail, kartu pemilik
+│   ├── 13-pesanan.css                                # Halaman pesanan
+│   ├── 14-upload-aksi.css                            # Crop foto, upload, aksi booking pemilik
+│   ├── 15-notif-sukses.css                           # Halaman notifikasi, sukses booking
+│   ├── 16-tentang.css                                # Tentang Kami
+│   ├── 17-invoice.css                                # E-Invoice / cetak
+│   ├── 18-responsif-lanjutan.css                     # Media query komponen baru
+│   └── 19-peta.css                                   # Peta interaktif & tombol lokasi
 ├── js/
 │   └── app.js
 └── uploads/
@@ -127,16 +127,6 @@ final/
     └── tentang-isi.xhtml/
 ```
 
-Semua halaman yang menghasilkan HTML menggunakan `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" ...>`
-dan elemen XHTML (atribut selalu diberi nilai, tag kosong ditutup `/>`).
-
-## Catatan Pengembangan
-
-- Tidak ada framework atau Composer. Peta pemilihan lokasi memakai Leaflet dari CDN. tile peta berasal dari OpenStreetMap.
-- Ikon memakai inline SVG. ilustrasi kamar dibuat dengan CSS.
-- Font Poppins dimuat dari Google Fonts. jika offline, browser memakai font sistem.
-- Data demo sudah mencakup kost, booking, ulasan, favorit, dan log aktivitas.
-- Untuk menguji ulang dari awal, impor ulang `database.sql` (tabel akan dibuat ulang).
 
 ## Alur Uji Cepat
 
