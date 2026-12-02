@@ -198,11 +198,11 @@ Proyek ini disusun dan dikembangkan oleh:
 
 | No | Nama Anggota | Peran |
 | :---: | :--- | :--- |
-| 1 | **Doni Prakoso Suyono** | Developer |
-| 2 | **Aditya Prima Putra** | Developer |
-| 3 | **Hizkia Sinathryan Anugerah** | Developer |
-| 4 | **Aloysius Gonzaga Dipta Krisna Atmaja** | Developer |
-| 5 | **Satria Geneva Rawinda Utomo** | Developer |
+| 1 | **Doni Prakoso Suyono** | Front-end |
+| 2 | **Aloysius Gonzaga Dipta Krisna Atmaja** | Front-end |
+| 3 | **Hizkia Sinathryan Anugerah** | Front-end |
+| 4 | **Aditya Prima Putra** | Back-end |
+| 5 | **Satria Geneva Rawinda Utomo** | Back-end |
 
 ---
 
