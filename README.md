@@ -14,7 +14,7 @@ Dibangun menggunakan **Native PHP**, **XHTML**, **CSS Modular**, dan **JavaScrip
 ![CSS3](https://img.shields.io/badge/CSS-Modular-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-[🌐 Live Demo](#-live-demo) • [⚙️ Kebutuhan Sistem](#%EF%B8%8F-kebutuhan-sistem) • [🔑 Akun Demo](#-akun-demo) • [✨ Fitur Utama](#-fitur-utama) • [📁 Struktur Folder](#-struktur-folder)
+[🌐 Live Demo](#-live-demo) • [⚙️ Kebutuhan Sistem](#%EF%B8%8F-kebutuhan-sistem) • [🔑 Akun Demo](#-akun-demo) • [✨ Fitur Utama](#-fitur-utama) • [📁 Struktur Folder](#-struktur-folder) • [👥 Tim Pengembang](#-tim-pengembang)
 
 </div>
 
@@ -29,16 +29,16 @@ Aplikasi dapat diakses dan diuji langsung melalui tautan berikut:
 
 ## ⚙️ Kebutuhan Sistem
 
-Lingkungan server lokal kami adalah **XAMPP** dan memenuhi spesifikasi berikut untuk menjalankan proyek:
+Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi spesifikasi berikut sebelum menjalankan proyek:
 
 - **PHP 7.4+** dengan ekstensi aktif: `pdo_mysql`, `mbstring`, dan `fileinfo`.
-- **MySQL 5.7+**.
+- **MySQL 5.7+** atau **MariaDB**.
 - **Apache Web Server** (XAMPP).
 - **Browser modern** dengan dukungan JavaScript ES6+ dan API Geolocation.
 - **Koneksi internet** untuk memuat peta interaktif (Leaflet.js & tile OpenStreetMap).
 
 > [!IMPORTANT]
-> Pastikan file foto dengan batas ukuran unggahan maksimal **2 MB per file**.
+> Pastikan direktori `uploads/avatars/`, `uploads/kost/`, dan `uploads/bukti/` memiliki izin tulis (*write permission*) oleh server web, dengan batas ukuran unggahan maksimal **2 MB per file**.
 
 ---
 
@@ -112,79 +112,102 @@ Klik bagian di bawah ini untuk melihat susunan lengkap direktori dan arsitektur 
 <details>
 <summary><b>📂 Klik untuk membuka struktur direktori <code>final/</code></b></summary>
 
-```text
-final/
-├── config.php                        # Konfigurasi database & konstanta aplikasi
-├── functions.php                     # Helper inti, autentikasi, upload, render komponen
-├── database.sql                      # Skema database & data awal (seeder demo)
-├── header.php / footer.php           # Layout halaman publik (XHTML)
-├── dash-header.php / dash-footer.php # Layout dashboard Admin & Pemilik
-│
-├── index.php                         # Halaman Beranda
-├── cari.php                          # Pencarian, filter & geolokasi Haversine
-├── detail.php                        # Detail properti, galeri, peta & ulasan
-├── booking.php                       # Formulir pengajuan sewa kamar
-├── sukses.php                        # Halaman konfirmasi booking & invoice
-├── favorit.php                       # Daftar kost favorit pengguna
-├── pesanan.php                       # Riwayat & status pesanan penyewa
-├── profil.php                        # Pengaturan profil, avatar & password
-├── login.php / daftar.php / logout.php / lupa.php
-├── check.php / fav.php               # Endpoint AJAX cek duplikat & toggle favorit
-│
-├── admin.php                         # Dashboard utama Admin
-├── admin-verifikasi.php              # Moderasi & persetujuan listing kost
-├── admin-pengguna.php                # Manajemen data & status pengguna
-├── admin-ulasan.php                  # Moderasi ulasan yang dilaporkan
-├── admin-pengaturan.php              # Konfigurasi sistem & biaya layanan
-│
-├── pemilik.php                       # Dashboard statistik & grafik Pemilik
-├── kost-saya.php                     # Daftar properti milik Pemilik
-├── kost-form.php                     # Form tambah/edit kost & crop foto
-├── booking-masuk.php                 # Verifikasi pembayaran & status pesanan masuk
-├── ulasan.php                        # Daftar ulasan & fitur balas ulasan
-│
-├── css-links.php                     # Loader urutan stylesheet (01 → 19)
-├── css/                              # Stylesheet modular berdasarkan halaman & komponen
-│   ├── 01-base.css                   # Variabel :root, reset & tipografi
-│   ├── 02-komponen-umum.css          # Tombol, navbar, avatar, badge & toast
-│   ├── 03-beranda.css                # Hero section, kategori & kartu kost
-│   ├── 04-footer-form.css            # Footer, elemen form & filter chips
-│   ├── 05-cari-detail.css            # Halaman pencarian, breadcrumb & detail
-│   ├── 06-booking-auth.css           # Halaman booking, login & registrasi
-│   ├── 07-panel-tabel.css            # Tabel data, profil & komponen panel
-│   ├── 08-dashboard.css              # Layout dashboard, grafik CSS & form properti
-│   ├── 09-responsif.css              # Breakpoint responsif utama
-│   ├── 10-notif-modal.css            # Lonceng notifikasi & modal konfirmasi
-│   ├── 11-beranda-lanjutan.css       # Slider hero, statistik & CTA
-│   ├── 12-detail-lanjutan.css        # Lightbox galeri & kartu profil pemilik
-│   ├── 13-pesanan.css                # Tampilan kartu pesanan penyewa
-│   ├── 14-upload-aksi.css            # Antarmuka crop foto & tombol aksi
-│   ├── 15-notif-sukses.css           # Halaman notifikasi & sukses transaksi
-│   ├── 16-tentang.css                # Halaman Tentang Kami
-│   ├── 17-invoice.css                # Desain cetak E-Invoice
-│   ├── 18-responsif-lanjutan.css     # Penyesuaian responsif komponen tambahan
-│   └── 19-peta.css                   # Styling kontainer peta interaktif
-│
-├── js/                               # Modul JavaScript terstruktur
-│   ├── 00-core.js                    # Utilitas inti (window.KostIn) — dimuat pertama
-│   ├── 01-navigasi.js                # Toggle menu navigasi mobile
-│   ├── 02-favorit-filter.js          # Aksi favorit AJAX & drawer filter
-│   ├── 03-validasi-form.js           # Pengecekan ketersediaan username/email
-│   ├── 04-foto-profil.js             # Pratinjau & crop foto profil
-│   ├── 05-upload-kost.js             # Drag-and-drop & cropper foto kost
-│   ├── 06-modal-flash.js             # Pengendali pop-up notifikasi sukses/gagal
-│   ├── 07-lokasi.js                  # Integrasi peta Leaflet & geolokasi GPS
-│   ├── 08-form-booking.js            # Kalkulator harga sewa & format ribuan
-│   ├── 09-slider-hero.js             # Kontrol carousel hero beranda
-│   ├── 10-galeri.js                  # Navigasi galeri & modal lightbox
-│   ├── 11-status-booking.js          # Polling status pesanan otomatis (15 detik)
-│   ├── 12-efek-masuk.js              # Animasi transisi elemen saat scroll
-│   └── invoice-print.js              # Handler cetak dokumen invoice
-│
-├── uploads/                          # Direktori penyimpanan media unggahan
-│   ├── avatars/                      # Foto profil pengguna
-│   ├── kost/                         # Foto galeri properti kost
-│   └── bukti/                        # Bukti pembayaran booking
-│
-└── xhtml/
-    └── tentang-isi.xhtml             # Konten statis halaman Tentang Kami
+    final/
+    ├── config.php                        # Konfigurasi database & konstanta aplikasi
+    ├── functions.php                     # Helper inti, autentikasi, upload, render komponen
+    ├── database.sql                      # Skema database & data awal (seeder demo)
+    ├── header.php / footer.php           # Layout halaman publik (XHTML)
+    ├── dash-header.php / dash-footer.php # Layout dashboard Admin & Pemilik
+    │
+    ├── index.php                         # Halaman Beranda
+    ├── cari.php                          # Pencarian, filter & geolokasi Haversine
+    ├── detail.php                        # Detail properti, galeri, peta & ulasan
+    ├── booking.php                       # Formulir pengajuan sewa kamar
+    ├── sukses.php                        # Halaman konfirmasi booking & invoice
+    ├── favorit.php                       # Daftar kost favorit pengguna
+    ├── pesanan.php                       # Riwayat & status pesanan penyewa
+    ├── profil.php                        # Pengaturan profil, avatar & password
+    ├── login.php / daftar.php / logout.php / lupa.php
+    ├── check.php / fav.php               # Endpoint AJAX cek duplikat & toggle favorit
+    │
+    ├── admin.php                         # Dashboard utama Admin
+    ├── admin-verifikasi.php              # Moderasi & persetujuan listing kost
+    ├── admin-pengguna.php                # Manajemen data & status pengguna
+    ├── admin-ulasan.php                  # Moderasi ulasan yang dilaporkan
+    ├── admin-pengaturan.php              # Konfigurasi sistem & biaya layanan
+    │
+    ├── pemilik.php                       # Dashboard statistik & grafik Pemilik
+    ├── kost-saya.php                     # Daftar properti milik Pemilik
+    ├── kost-form.php                     # Form tambah/edit kost & crop foto
+    ├── booking-masuk.php                 # Verifikasi pembayaran & status pesanan masuk
+    ├── ulasan.php                        # Daftar ulasan & fitur balas ulasan
+    │
+    ├── css-links.php                     # Loader urutan stylesheet (01 → 19)
+    ├── css/                              # Stylesheet modular berdasarkan halaman & komponen
+    │   ├── 01-base.css                   # Variabel :root, reset & tipografi
+    │   ├── 02-komponen-umum.css          # Tombol, navbar, avatar, badge & toast
+    │   ├── 03-beranda.css                # Hero section, kategori & kartu kost
+    │   ├── 04-footer-form.css            # Footer, elemen form & filter chips
+    │   ├── 05-cari-detail.css            # Halaman pencarian, breadcrumb & detail
+    │   ├── 06-booking-auth.css           # Halaman booking, login & registrasi
+    │   ├── 07-panel-tabel.css            # Tabel data, profil & komponen panel
+    │   ├── 08-dashboard.css              # Layout dashboard, grafik CSS & form properti
+    │   ├── 09-responsif.css              # Breakpoint responsif utama
+    │   ├── 10-notif-modal.css            # Lonceng notifikasi & modal konfirmasi
+    │   ├── 11-beranda-lanjutan.css       # Slider hero, statistik & CTA
+    │   ├── 12-detail-lanjutan.css        # Lightbox galeri & kartu profil pemilik
+    │   ├── 13-pesanan.css                # Tampilan kartu pesanan penyewa
+    │   ├── 14-upload-aksi.css            # Antarmuka crop foto & tombol aksi
+    │   ├── 15-notif-sukses.css           # Halaman notifikasi & sukses transaksi
+    │   ├── 16-tentang.css                # Halaman Tentang Kami
+    │   ├── 17-invoice.css                # Desain cetak E-Invoice
+    │   ├── 18-responsif-lanjutan.css     # Penyesuaian responsif komponen tambahan
+    │   └── 19-peta.css                   # Styling kontainer peta interaktif
+    │
+    ├── js/                               # Modul JavaScript terstruktur
+    │   ├── 00-core.js                    # Utilitas inti (window.KostIn) — dimuat pertama
+    │   ├── 01-navigasi.js                # Toggle menu navigasi mobile
+    │   ├── 02-favorit-filter.js          # Aksi favorit AJAX & drawer filter
+    │   ├── 03-validasi-form.js           # Pengecekan ketersediaan username/email
+    │   ├── 04-foto-profil.js             # Pratinjau & crop foto profil
+    │   ├── 05-upload-kost.js             # Drag-and-drop & cropper foto kost
+    │   ├── 06-modal-flash.js             # Pengendali pop-up notifikasi sukses/gagal
+    │   ├── 07-lokasi.js                  # Integrasi peta Leaflet & geolokasi GPS
+    │   ├── 08-form-booking.js            # Kalkulator harga sewa & format ribuan
+    │   ├── 09-slider-hero.js             # Kontrol carousel hero beranda
+    │   ├── 10-galeri.js                  # Navigasi galeri & modal lightbox
+    │   ├── 11-status-booking.js          # Polling status pesanan otomatis (15 detik)
+    │   ├── 12-efek-masuk.js              # Animasi transisi elemen saat scroll
+    │   └── invoice-print.js              # Handler cetak dokumen invoice
+    │
+    ├── uploads/                          # Direktori penyimpanan media unggahan
+    │   ├── avatars/                      # Foto profil pengguna
+    │   ├── kost/                         # Foto galeri properti kost
+    │   └── bukti/                        # Bukti pembayaran booking
+    │
+    └── xhtml/
+        └── tentang-isi.xhtml             # Konten statis halaman Tentang Kami
+
+</details>
+
+---
+
+## 👥 Tim Pengembang
+
+Proyek ini disusun dan dikembangkan oleh:
+
+| No | Nama Anggota | Peran |
+| :---: | :--- | :--- |
+| 1 | **Doni Prakoso Suyono** | Developer |
+| 2 | **Aditya Prima Putra** | Developer |
+| 3 | **Hizkia Sinathryan Anugerah** | Developer |
+| 4 | **Aloysius Gonzaga Dipta Krisna Atmaja** | Developer |
+| 5 | **Satria Geneva Rawinda Utomo** | Developer |
+
+---
+
+<div align="center">
+
+Dikembangkan untuk Tugas Besar Pemrograman Web Dasar — **Kost.In**
+
+</div>
