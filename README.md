@@ -97,8 +97,27 @@ final/
 ├── kost-form.php
 ├── booking-masuk.php
 ├── ulasan.php
-├── css/
-│   └── style.css
+├── css-links.php              # Daftar <link> stylesheet (urutan penting!)
+├── css/                       # CSS dipecah per bagian (dimuat berurutan 01 → 19)
+│   ├── 01-base.css            # Variabel :root, reset, tipografi dasar
+│   ├── 02-komponen-umum.css   # Tombol, logo, avatar, navigasi, flash, toast
+│   ├── 03-beranda.css         # Hero, ilustrasi kamar, kategori, kartu kost, "kenapa"
+│   ├── 04-footer-form.css     # Footer, form dasar, chip
+│   ├── 05-cari-detail.css     # Pencarian, breadcrumb, halaman detail
+│   ├── 06-booking-auth.css    # Booking, sukses, login/daftar
+│   ├── 07-panel-tabel.css     # Panel & profil, tabel, badge
+│   ├── 08-dashboard.css       # Dashboard, tab, panel dashboard, form kost
+│   ├── 09-responsif.css       # Media query utama + animasi masuk
+│   ├── 10-notif-modal.css     # Lonceng notifikasi, modal flash
+│   ├── 11-beranda-lanjutan.css# Slider, showcase, statistik, langkah, CTA, filter harga
+│   ├── 12-detail-lanjutan.css # Galeri detail, kartu pemilik
+│   ├── 13-pesanan.css         # Halaman pesanan
+│   ├── 14-upload-aksi.css     # Crop foto, upload, aksi booking pemilik
+│   ├── 15-notif-sukses.css    # Halaman notifikasi, sukses booking
+│   ├── 16-tentang.css         # Tentang Kami
+│   ├── 17-invoice.css         # E-Invoice / cetak
+│   ├── 18-responsif-lanjutan.css # Media query komponen baru
+│   └── 19-peta.css            # Peta interaktif & tombol lokasi
 ├── js/
 │   └── app.js
 └── uploads/
