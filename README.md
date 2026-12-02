@@ -71,22 +71,22 @@ Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Penca
 
 ```
 final/
-├── config.php                 # Konfigurasi database & aplikasi
-├── functions.php              # Helper inti, auth, upload, render kartu
-├── database.sql               # Skema + data demo
-├── header.php / footer.php    # Layout publik (XHTML)
+├── config.php                         # Konfigurasi database & aplikasi
+├── functions.php                      # Helper inti, auth, upload, render kartu
+├── database.sql                       # Skema + data demo
+├── header.php / footer.php            # Layout publik (XHTML)
 ├── dash-header.php / dash-footer.php  # Layout dashboard admin & pemilik
-├── index.php                  # Beranda
-├── cari.php                   # Pencarian + filter + geolokasi
-├── detail.php                 # Detail kost, peta, ulasan
-├── booking.php                # Form booking
-├── sukses.php                 # Konfirmasi booking berhasil
-├── favorit.php                # Daftar favorit
+├── index.php                          # Beranda
+├── cari.php                           # Pencarian + filter + geolokasi
+├── detail.php                         # Detail kost, peta, ulasan
+├── booking.php                        # Form booking
+├── sukses.php                         # Konfirmasi booking berhasil
+├── favorit.php                        # Daftar favorit
 ├── login.php / daftar.php / logout.php / lupa.php
-├── profil.php                 # Profil + foto + password
-├── pesanan.php                # Pesanan pencari
-├── check.php                  # cek username/email
-├── fav.php                    # favorit
+├── profil.php                         # Profil + foto + password
+├── pesanan.php                        # Pesanan pencari
+├── check.php                          # cek username/email
+├── fav.php                            # favorit
 ├── admin.php
 ├── admin-verifikasi.php
 ├── admin-pengguna.php
