@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="3840" height="2160" alt="Web Dasar (1)" src="https://github.com/user-attachments/assets/1dd2f8ef-70d9-4215-9421-9eb115751a3b" />
+<img width="100%" alt="Kost.In Banner" src="https://github.com/user-attachments/assets/1dd2f8ef-70d9-4215-9421-9eb115751a3b" />
+
+<br /><br />
 
 # 🏠 Kost.In — Aplikasi Pencarian & Booking Kost
 
