@@ -119,7 +119,20 @@ final/
 │   ├── 18-responsif-lanjutan.css                     # Media query komponen baru
 │   └── 19-peta.css                                   # Peta interaktif & tombol lokasi
 ├── js/
-│   └── app.js
+│   ├── 00-core.js             # Helper bersama (WAJIB dimuat pertama), diekspor lewat window.KostIn
+│   ├── 01-navigasi.js         # Menu navigasi mobile
+│   ├── 02-favorit-filter.js   # Favorit dan filter mobile
+│   ├── 03-validasi-form.js    # Cek username/email unik, kekuatan password
+│   ├── 04-foto-profil.js      # Nama berkas, crop foto profil
+│   ├── 05-upload-kost.js      # Drag & drop, pratinjau/crop foto kost
+│   ├── 06-modal-flash.js      # Modal sukses/gagal
+│   ├── 07-lokasi.js           # Peta pilih titik, geolokasi, pemilih lokasi
+│   ├── 08-form-booking.js     # Kalkulasi booking, format ribuan, peringatan form
+│   ├── 09-slider-hero.js      # Slider hero beranda
+│   ├── 10-galeri.js           # Galeri detail dan lightbox
+│   ├── 11-status-booking.js   # Hitung mundur dan sinkronisasi status booking
+│   ├── 12-efek-masuk.js       # Efek masuk halus
+│   └── invoice-print.js
 └── uploads/
 │   ├── avatars/
 │   └── kost/
