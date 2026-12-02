@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 02-favorit-filter.js
    Favorit (hati) dan filter mobile
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

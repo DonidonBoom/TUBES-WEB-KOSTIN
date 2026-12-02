@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 12-efek-masuk.js
    Efek masuk halus (IntersectionObserver)
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

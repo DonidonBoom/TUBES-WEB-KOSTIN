@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 04-foto-profil.js
    Nama berkas terpilih dan crop foto profil
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

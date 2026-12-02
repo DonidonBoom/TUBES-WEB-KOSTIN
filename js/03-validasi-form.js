@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 03-validasi-form.js
    Deteksi username/email unik dan kekuatan password
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

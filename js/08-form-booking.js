@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 08-form-booking.js
    Kalkulasi booking, format ribuan, peringatan form kost
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

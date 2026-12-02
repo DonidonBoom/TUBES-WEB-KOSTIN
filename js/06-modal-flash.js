@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 06-modal-flash.js
    Modal flash sukses/gagal
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

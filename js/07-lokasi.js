@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 07-lokasi.js
    Peta pilih titik, geolokasi pencarian, pemilih lokasi kost
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

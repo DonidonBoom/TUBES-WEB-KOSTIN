@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 11-status-booking.js
    Hitung mundur pembayaran dan sinkronisasi status booking
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

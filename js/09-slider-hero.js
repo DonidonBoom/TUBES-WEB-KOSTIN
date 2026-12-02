@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 09-slider-hero.js
    Slider hero beranda
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

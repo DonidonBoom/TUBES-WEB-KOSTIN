@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 01-navigasi.js
    Navigasi publik (tombol menu mobile)
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 05-upload-kost.js
    Drag & drop dan pratinjau/crop foto kost
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';

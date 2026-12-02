@@ -1,7 +1,6 @@
 /* ============================================================
    Kost.In - 10-galeri.js
    Galeri detail kost dan lightbox
-   Membutuhkan 00-core.js (dimuat lebih dulu).
    ============================================================ */
 (function () {
   'use strict';
