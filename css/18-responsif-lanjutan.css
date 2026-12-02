@@ -1,0 +1,147 @@
+/* ---------- Responsif komponen baru ---------- */
+@media (max-width: 1080px) {
+    .stat-mini-grid.six {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about-hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-art {
+        display: none;
+    }
+
+    .booking-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 900px) {
+    .stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps-grid, .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-two {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .pay-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-meta-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .booking-steps {
+        padding: 14px 14px 4px;
+    }
+
+    .step-label {
+        font-size: 9px;
+    }
+
+    .cta-band {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px;
+    }
+
+    .gallery-stage {
+        height: 330px;
+    }
+}
+
+@media (max-width: 640px) {
+    .stat-mini-grid.six {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .success-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .booking-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bc-head-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .booking-status-panel {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .status-actions {
+        justify-content: flex-start;
+    }
+
+    .pay-head {
+        flex-direction: column;
+    }
+
+    .gallery-stage {
+        height: 250px;
+    }
+
+    .gallery-thumbs {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .booking-meta-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-controls {
+        bottom: -42px;
+    }
+
+    .hero-slider {
+        min-height: 300px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 400px) {
+    .stat-mini-grid.six {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-steps {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px 0;
+    }
+
+    .booking-step:nth-child(2):after {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .showcase-track, .booking-step.current .step-dot, .status-orb.pulsing, .nav-bell-dot, .flash-dialog, .hero-slide {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+

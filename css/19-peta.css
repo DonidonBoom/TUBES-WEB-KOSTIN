@@ -1,0 +1,57 @@
+/* Peta interaktif pemilihan titik kost */
+.kost-leaflet-map {
+    width: 100%;
+    height: 320px;
+    min-height: 260px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    z-index: 1;
+    background: #eaf3ff;
+}
+
+.kost-form-side .map-picker {
+    position: relative;
+    height: auto;
+    overflow: visible;
+}
+
+.kost-form-side .map-btn {
+    position: static;
+    margin-top: 10px;
+}
+
+.photo-preview-remove {
+    display: block;
+    width: calc(100% - 12px);
+    margin: 4px 6px 6px;
+    padding: 6px 8px;
+    border: 0;
+    border-radius: 7px;
+    background: #fff0f0;
+    color: #b42318;
+    font: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.photo-preview-remove:hover {
+    background: #ffdede;
+}
+
+.crop-photo-item .kost-crop-canvas {
+    width: 100%;
+    height: auto;
+    display: block;
+    cursor: grab;
+    touch-action: none;
+}
+
+.crop-photo-item .kost-crop-canvas.dragging {
+    cursor: grabbing;
+}
+
+/* Tombol lokasi saat ini pada form kost */
+.geo-locate-row {
+    margin: 0 0 10px;
+}

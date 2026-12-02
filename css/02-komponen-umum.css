@@ -1,0 +1,301 @@
+/* ---------- Tombol ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--primary);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: background .18s ease, transform .18s ease, box-shadow .18s ease;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-outline {
+    background: #fff;
+    color: var(--primary);
+    border: 1.5px solid var(--primary);
+}
+
+.btn-outline:hover {
+    background: var(--soft);
+}
+
+.btn-soft {
+    background: var(--soft);
+    color: var(--primary);
+}
+
+.btn-soft:hover {
+    background: #DCEBFF;
+}
+
+.btn-accent {
+    background: var(--accent);
+    color: #4A3200;
+}
+
+.btn-accent:hover {
+    background: #F5A93B;
+}
+
+.btn-success {
+    background: var(--success);
+    color: #fff;
+}
+
+.btn-success:hover {
+    background: #16A34A;
+}
+
+.btn-outline-danger {
+    background: #fff;
+    color: var(--danger);
+    border: 1.5px solid var(--danger);
+}
+
+.btn-outline-danger:hover {
+    background: #FFF1F1;
+}
+
+.btn-disabled {
+    background: var(--line);
+    color: var(--muted);
+    cursor: not-allowed;
+}
+
+.btn-sm {
+    min-height: 38px;
+    padding: 0 16px;
+    font-size: 12.5px;
+    border-radius: 10px;
+}
+
+.btn-xs {
+    min-height: 32px;
+    padding: 0 12px;
+    font-size: 11.5px;
+    border-radius: 9px;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 3px solid rgba(56, 189, 248, .35);
+    outline-offset: 1px;
+}
+
+/* ---------- Logo & avatar ---------- */
+.logo {
+    display: inline-flex;
+    align-items: baseline;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -.8px;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+.logo-light {
+    color: #fff;
+}
+
+.logo-light span {
+    color: #8ED6FF;
+}
+
+.av {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #E8F1FF;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    flex: none;
+    overflow: hidden;
+}
+
+.av-sm {
+    width: 34px;
+    height: 34px;
+    font-size: 11px;
+}
+
+.av-md {
+    width: 42px;
+    height: 42px;
+    font-size: 13px;
+}
+
+.av-img {
+    padding: 0;
+    background: #EAF3FF;
+}
+
+.av-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---------- Navigasi publik ---------- */
+.site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+
+.nav-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 80px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: 12px;
+}
+
+.nav-links a {
+    padding: 10px 18px;
+    border-radius: 12px;
+    color: var(--muted);
+    font-size: 13.5px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+    background: var(--soft-2);
+}
+
+.nav-links a.on {
+    background: #EFF6FF;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.nav-auth {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-avatar {
+    display: inline-flex;
+}
+
+.nav-toggle {
+    display: none;
+    margin-left: auto;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #fff;
+    color: var(--primary);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* ---------- Flash ---------- */
+.flash-stack {
+    max-width: 1240px;
+    margin: 16px auto 0;
+    padding: 0 24px;
+    display: grid;
+    gap: 8px;
+}
+
+.flash {
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.flash.ok {
+    background: #E7F8EE;
+    color: #157A3E;
+}
+
+.flash.err {
+    background: #FDECEC;
+    color: #B42318;
+}
+
+.flash.info {
+    background: var(--soft);
+    color: var(--primary);
+}
+
+/* ---------- Toast ---------- */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 26px;
+    z-index: 120;
+    max-width: calc(100% - 32px);
+    padding: 11px 18px;
+    border-radius: 12px;
+    background: #172B4D;
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 500;
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    transform: translate(-50%, 16px);
+    transition: opacity .2s ease, transform .2s ease;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+.toast.warn {
+    background: #A66A00;
+}
+
+.toast.err {
+    background: #B42318;
+}
+

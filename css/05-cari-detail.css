@@ -1,0 +1,315 @@
+/* ---------- Pencarian ---------- */
+.search-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    padding-top: 32px;
+    padding-bottom: 48px;
+    align-items: start;
+}
+
+.filter-card {
+    display: grid;
+    gap: 18px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: 22px;
+    position: sticky;
+    top: 100px;
+}
+
+.filter-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-head h3 {
+    font-size: 18px;
+}
+
+.filter-close {
+    display: none;
+    border: 0;
+    background: var(--soft);
+    color: var(--primary);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.filter-group {
+    display: grid;
+    gap: 8px;
+}
+
+.filter-label {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.price-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.toggle-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    cursor: pointer;
+}
+
+.geo-row {
+    display: grid;
+    gap: 6px;
+}
+
+.geo-note {
+    margin: 0;
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+.results-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.results-head h2 {
+    font-size: 28px;
+    letter-spacing: -.6px;
+}
+
+.results-head p {
+    margin-top: 2px;
+    font-size: 12.5px;
+}
+
+.results-tools {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.sort-select {
+    width: 180px;
+    height: 42px;
+}
+
+.filter-toggle {
+    display: none;
+}
+
+/* ---------- Breadcrumb & detail ---------- */
+.breadcrumb {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 24px 0 16px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.breadcrumb b {
+    color: var(--text);
+    font-weight: 500;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1.9fr 1fr;
+    grid-template-rows: 190px 190px;
+    gap: 12px;
+    height: 392px;
+    margin-bottom: 28px;
+}
+
+.gallery-main {
+    position: relative;
+    grid-row: span 2;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #EAF3FF;
+}
+
+.gallery-side {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 12px;
+}
+
+.gallery-thumb {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #EAF3FF;
+}
+
+.gallery-main img, .gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-more {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    background: #fff;
+    color: var(--primary);
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 32px;
+    align-items: start;
+    padding-bottom: 48px;
+}
+
+.detail-title {
+    margin: 4px 0 6px;
+    font-size: 34px;
+    letter-spacing: -.8px;
+}
+
+.detail-rating {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.detail-panel {
+    margin-bottom: 16px;
+}
+
+.detail-panel h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.meta-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+}
+
+.meta-row:last-child {
+    border-bottom: 0;
+}
+
+.meta-row span {
+    color: var(--muted);
+}
+
+.map-wrap {
+    height: 220px;
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background: #DCEBFF;
+}
+
+.map-frame {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.map-placeholder {
+    height: 220px;
+    border-radius: 14px;
+    background: #DCEBFF;
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 6px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.map-pin {
+    display: block;
+    width: 26px;
+    height: 26px;
+    border-radius: 50% 50% 50% 0;
+    background: var(--primary);
+    transform: rotate(-45deg);
+}
+
+.review-item {
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+}
+
+.review-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.stars {
+    color: #F5A623;
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+.review-reply {
+    background: var(--soft);
+    border-left: 3px solid var(--primary);
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+.review-form {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 12px;
+}
+
+.review-form h4 {
+    font-size: 14px;
+}
+
+.detail-side {
+    position: sticky;
+    top: 100px;
+}
+
+.booking-card {
+    padding: 22px;
+}
+
+.booking-mini {
+    display: grid;
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.booking-card .center {
+    margin-top: 10px;
+}
+

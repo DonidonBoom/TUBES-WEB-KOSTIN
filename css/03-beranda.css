@@ -1,0 +1,536 @@
+/* ---------- Hero ---------- */
+.hero {
+    background: #E9F2FF;
+    padding: 56px 0 52px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.pill-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 0 14px;
+    border-radius: 20px;
+    background: #fff;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(22, 119, 232, .08);
+}
+
+.hero h1 {
+    margin: 18px 0 16px;
+    font-size: 50px;
+    line-height: 1.13;
+    letter-spacing: -1.6px;
+    font-weight: 800;
+}
+
+.hero h1 em {
+    font-style: normal;
+    color: var(--primary);
+}
+
+.lead {
+    max-width: 540px;
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 26px;
+}
+
+.search-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr auto;
+    gap: 12px;
+    align-items: end;
+    padding: 16px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: var(--shadow-lg);
+}
+
+.search-field label {
+    display: block;
+    margin: 0 0 4px 4px;
+    font-size: 11.5px;
+    color: var(--muted);
+}
+
+.search-field input, .search-field select {
+    height: 44px;
+}
+
+.search-card .btn {
+    height: 44px;
+    min-height: 44px;
+}
+
+.hero-art {
+    position: relative;
+    height: 390px;
+}
+
+.hero-art-card {
+    height: 100%;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.float-badge {
+    position: absolute;
+    z-index: 3;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 9px 14px;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.fb-price {
+    top: 22px;
+    right: -12px;
+}
+
+.fb-rating {
+    left: -22px;
+    bottom: 32px;
+}
+
+.hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.orb-1 {
+    width: 96px;
+    height: 96px;
+    right: -26px;
+    bottom: -24px;
+    background: radial-gradient(circle at 32% 28%, #fff, var(--secondary) 45%, var(--primary));
+}
+
+.orb-2 {
+    width: 52px;
+    height: 52px;
+    top: -18px;
+    left: 44px;
+    background: radial-gradient(circle at 32% 28%, #fff, var(--accent) 55%, #E8952A);
+}
+
+/* ---------- Ilustrasi kamar (CSS) ---------- */
+.room {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 150px;
+    overflow: hidden;
+    background: linear-gradient(var(--c1) 0 72%, var(--c2) 72% 100%);
+}
+
+.r-sun {
+    position: absolute;
+    top: 11%;
+    right: 10%;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 7px rgba(255, 184, 77, .16);
+}
+
+.r-window {
+    position: absolute;
+    top: 15%;
+    left: 9%;
+    width: 27%;
+    height: 30%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 7px;
+}
+
+.r-window i {
+    display: block;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.r-plant {
+    position: absolute;
+    left: 9%;
+    bottom: 25%;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--success);
+}
+
+.r-plant b {
+    position: absolute;
+    left: 50%;
+    top: 76%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 44px;
+    background: #fff;
+    border-radius: 0 0 4px 4px;
+}
+
+.r-lamp {
+    position: absolute;
+    right: 34%;
+    top: 35%;
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: #B9D7FF;
+}
+
+.r-bed {
+    position: absolute;
+    right: 8%;
+    bottom: 20%;
+    width: 52%;
+    height: 27%;
+    background: var(--primary);
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.r-bed:before {
+    content: "";
+    position: absolute;
+    left: -4%;
+    top: -20%;
+    width: 32%;
+    height: 74%;
+    background: #fff;
+    border-radius: 10px;
+    z-index: -1;
+}
+
+.r-bed i {
+    position: absolute;
+    left: 25%;
+    top: -14px;
+    width: 32%;
+    height: 24px;
+    border-radius: 8px;
+    background: var(--secondary);
+}
+
+.c0 {
+    --c1: #DCEBFF;
+    --c2: #BBD7FF;
+}
+
+.c1 {
+    --c1: #E3F7FF;
+    --c2: #BDE8FA;
+}
+
+.c2 {
+    --c1: #FFF1DC;
+    --c2: #FFD9A0;
+}
+
+.c3 {
+    --c1: #E5F8EC;
+    --c2: #BDECCF;
+}
+
+.c4 {
+    --c1: #EDE7FF;
+    --c2: #D1C4FF;
+}
+
+.c5 {
+    --c1: #FFE7EE;
+    --c2: #FFC6D6;
+}
+
+/* ---------- Section umum ---------- */
+.section {
+    padding: 42px 0;
+}
+
+.section-tight {
+    padding: 28px 0;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.section-head h2 {
+    font-size: 28px;
+    letter-spacing: -.6px;
+}
+
+.section-head p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.page-heading {
+    margin: 32px 0 22px;
+}
+
+.page-heading h1 {
+    font-size: 32px;
+    letter-spacing: -.8px;
+}
+
+.page-heading p {
+    margin-top: 4px;
+}
+
+/* ---------- Kategori ---------- */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: var(--shadow);
+    border: 2px solid transparent;
+    transition: border-color .18s, transform .18s;
+}
+
+.category-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.category-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: var(--soft);
+    color: var(--primary);
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    font-weight: 700;
+    flex: none;
+}
+
+.category-text b {
+    display: block;
+    font-size: 14.5px;
+}
+
+.category-text small {
+    display: block;
+    color: var(--muted);
+    font-size: 11.5px;
+}
+
+/* ---------- Kartu kost ---------- */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card-grid.two-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+    transition: transform .18s, box-shadow .18s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.ph {
+    position: relative;
+    height: 220px;
+    overflow: hidden;
+    background: #EAF3FF;
+}
+
+.ph-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: #fff;
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(23, 43, 77, .08);
+}
+
+.hb {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    border-radius: 50%;
+    background: #fff;
+    color: #B8C4D6;
+    font-size: 17px;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(23, 43, 77, .1);
+}
+
+.hb.on {
+    color: var(--danger);
+}
+
+.cb {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    padding: 16px;
+}
+
+.cb h3 {
+    font-size: 16px;
+    line-height: 1.3;
+}
+
+.rating-line {
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+.dist {
+    align-self: flex-start;
+    background: var(--soft);
+    color: var(--primary);
+    border-radius: 8px;
+    padding: 3px 8px;
+    font-size: 11px;
+}
+
+.facility-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.facility-chips span {
+    background: var(--soft);
+    color: var(--primary);
+    border-radius: 10px;
+    padding: 3px 10px;
+    font-size: 10.5px;
+}
+
+.facility-chips.big span {
+    padding: 6px 14px;
+    font-size: 12.5px;
+    border-radius: 20px;
+}
+
+.card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.price {
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.price small {
+    color: var(--muted);
+    font-size: 10.5px;
+    font-weight: 400;
+}
+
+.price.big {
+    font-size: 30px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 6px;
+}
+
+/* ---------- Kenapa ---------- */
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.why-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.why-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: var(--primary);
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.why-card h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.why-card p {
+    color: var(--muted);
+    font-size: 12.5px;
+}
+

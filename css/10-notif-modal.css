@@ -1,0 +1,187 @@
+/* ============================================================
+   REVISI EVALUATOR - komponen baru & penyempurnaan tampilan
+   ============================================================ */
+
+/* ---------- Lonceng notifikasi ---------- */
+.nav-bell {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--soft);
+    color: var(--primary);
+    font-size: 16px;
+}
+
+.nav-bell:hover {
+    background: #DCEBFF;
+}
+
+.nav-bell-dot {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: var(--danger);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 2px #fff;
+    animation: bellPop .5s ease;
+}
+
+@keyframes bellPop {
+    0% {
+        transform: scale(.4);
+    }
+    70% {
+        transform: scale(1.15);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ---------- Modal flash sukses / gagal ---------- */
+.flash-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: none;
+    pointer-events: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(15, 42, 85, .45);
+    -webkit-backdrop-filter: blur(3px);
+    backdrop-filter: blur(3px);
+}
+
+.flash-modal.show {
+    display: flex;
+    animation: fadeIn .22s ease both;
+}
+
+.flash-dialog {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 380px;
+    padding: 30px 26px 26px;
+    border-radius: 22px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 30px 70px rgba(15, 42, 85, .3);
+    animation: popIn .34s cubic-bezier(.2, 1.3, .5, 1) both;
+    overflow: hidden;
+}
+
+.flash-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 26px;
+    font-weight: 700;
+    background: var(--success);
+    box-shadow: 0 10px 24px rgba(34, 197, 94, .28);
+}
+
+.flash-dialog h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.flash-messages {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.flash-messages p {
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+.flash-modal.tone-err .flash-icon {
+    background: var(--danger);
+    box-shadow: 0 10px 24px rgba(239, 68, 68, .28);
+}
+
+.flash-modal.tone-err .flash-dialog h3 {
+    color: #B42318;
+}
+
+.flash-modal.tone-info .flash-icon {
+    background: var(--primary);
+    box-shadow: 0 10px 24px rgba(22, 119, 232, .28);
+}
+
+.flash-progress {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 100%;
+    background: rgba(34, 197, 94, .18);
+}
+
+.flash-progress:after {
+    content: "";
+    display: block;
+    height: 100%;
+    width: 100%;
+    background: var(--success);
+    animation: flashBar 9s linear forwards;
+}
+
+.flash-modal.tone-err .flash-progress:after {
+    background: var(--danger);
+}
+
+.flash-modal.tone-info .flash-progress:after {
+    background: var(--primary);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: translateY(14px) scale(.94);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes flashBar {
+    from {
+        width: 100%;
+    }
+    to {
+        width: 0;
+    }
+}
+

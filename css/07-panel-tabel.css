@@ -1,0 +1,323 @@
+/* ---------- Panel & profil ---------- */
+.panel {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 24px;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.panel-head h2 {
+    font-size: 18px;
+    letter-spacing: -.3px;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.profile-card {
+    text-align: center;
+    padding: 24px;
+}
+
+.profile-avatar-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.profile-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--soft);
+    display: block;
+}
+
+.avatar-fallback {
+    background: var(--soft);
+    color: var(--primary);
+    font-size: 34px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+}
+
+.profile-card h2 {
+    font-size: 19px;
+}
+
+.profile-badges {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 10px 0;
+}
+
+.avatar-form {
+    margin-top: 16px;
+    display: grid;
+    gap: 10px;
+}
+
+.upload-box {
+    display: grid;
+    place-items: center;
+    gap: 3px;
+    padding: 16px;
+    border: 1.5px dashed #A9C7F0;
+    border-radius: 14px;
+    background: #F7FAFF;
+    text-align: center;
+    cursor: pointer;
+}
+
+.upload-box:hover {
+    background: var(--soft);
+}
+
+.upload-icon {
+    font-size: 20px;
+    color: var(--primary);
+    line-height: 1;
+}
+
+.upload-box b {
+    font-size: 12.5px;
+}
+
+.upload-box small {
+    font-size: 10.5px;
+    color: var(--muted);
+}
+
+.file-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+}
+
+.avatar-preview {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 4px auto 0;
+}
+
+.profile-main {
+    display: grid;
+    gap: 20px;
+}
+
+.profile-form {
+    display: grid;
+    gap: 16px;
+    margin-top: 4px;
+}
+
+.narrow-card {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.info-box {
+    background: var(--soft-2);
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+/* ---------- Tabel & pesanan ---------- */
+.table-panel {
+    padding: 0;
+    overflow: hidden;
+}
+
+.table-panel .panel-head {
+    padding: 20px 24px 0;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+}
+
+.data-table th {
+    padding: 14px 16px;
+    background: #F7FAFF;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.data-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.data-table tbody tr:hover {
+    background: #FAFCFF;
+}
+
+.data-table tr.selected {
+    background: #F0F7FF;
+}
+
+.table-kost {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.table-thumb {
+    position: relative;
+    width: 56px;
+    height: 44px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex: none;
+    display: block;
+    background: #EAF3FF;
+}
+
+.table-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.table-thumb .room {
+    min-height: 100%;
+}
+
+.table-kost b {
+    display: block;
+    font-size: 12.5px;
+}
+
+.table-kost small {
+    display: block;
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+.table-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.table-user b {
+    display: block;
+    font-size: 12.5px;
+}
+
+.table-user small {
+    display: block;
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+.stat-mini-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.stat-mini {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    padding: 16px 18px;
+}
+
+.stat-mini span {
+    display: block;
+    color: var(--muted);
+    font-size: 10.5px;
+}
+
+.stat-mini b {
+    font-size: 22px;
+}
+
+/* ---------- Badge ---------- */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 10.5px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.b-pending, .b-kost-menunggu {
+    background: #FFF4DC;
+    color: #9A6500;
+}
+
+.b-lunas, .b-aktif, .b-kost-aktif, .b-role-admin {
+    background: #E7F8EE;
+    color: #157A3E;
+}
+
+.b-dibatalkan, .b-danger, .b-nonaktif, .b-kost-ditolak {
+    background: #FDECEC;
+    color: #B42318;
+}
+
+.b-selesai {
+    background: #E4F0FF;
+    color: var(--primary);
+}
+
+.b-kost-nonaktif {
+    background: #EEF2F7;
+    color: var(--muted);
+}
+
+.b-role-pencari {
+    background: #E4F0FF;
+    color: var(--primary);
+}
+
+.b-role-pemilik {
+    background: #FFF4DC;
+    color: #9A6500;
+}
+

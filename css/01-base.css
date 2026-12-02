@@ -1,0 +1,102 @@
+/* ============================================================
+   Kost.In - Design System
+   ============================================================ */
+:root {
+    --primary: #1677E8;
+    --primary-dark: #0F5FC4;
+    --secondary: #38BDF8;
+    --bg: #F5F9FF;
+    --surface: #FFFFFF;
+    --text: #172B4D;
+    --muted: #718096;
+    --accent: #FFB84D;
+    --success: #22C55E;
+    --danger: #EF4444;
+    --line: #E3ECF8;
+    --soft: #EAF3FF;
+    --soft-2: #F4F9FF;
+    --shadow: 0 8px 24px rgba(23, 43, 77, .08);
+    --shadow-lg: 0 18px 40px rgba(23, 43, 77, .12);
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, p {
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+button, input, select, textarea {
+    font-family: inherit;
+}
+
+ul, ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.small {
+    font-size: 12.5px;
+}
+
+.center {
+    text-align: center;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.text-primary {
+    color: var(--primary);
+}
+
+.text-success {
+    color: var(--success);
+}
+
+.text-danger {
+    color: var(--danger);
+}
+
+.inline-form {
+    display: inline;
+}
+
