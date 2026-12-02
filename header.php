@@ -18,7 +18,7 @@ $dashUrl   = $u && $u['role'] === 'admin' ? 'admin.php' : ($u && $u['role'] === 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&amp;display=swap" />
-<link rel="stylesheet" type="text/css" href="<?= e(url('css/style.css')) ?>" />
+<?php include __DIR__ . '/css-links.php'; ?>
 </head>
 <body class="public-body <?= e($bodyClass) ?>" data-page="<?= e($active) ?>" data-base="<?= e(BASE_URL) ?>">
 <div class="site-nav">

@@ -30,7 +30,7 @@ $pay   = payment_info($b['metode']);
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>E-Invoice <?= e($b['kode']) ?> - <?= e($site) ?></title>
-<link rel="stylesheet" type="text/css" href="<?= e(url('css/style.css')) ?>" />
+<?php include __DIR__ . '/css-links.php'; ?>
 </head>
 <body class="invoice-body">
 <div class="invoice-toolbar no-print">
