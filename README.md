@@ -3,7 +3,7 @@
 <img width="436" height="142" alt="Kost.In Logo" src="https://github.com/user-attachments/assets/e6c9bd50-c756-48eb-af49-9b369366c1a4" />
 
 
-# 🏠 Kost.In — Aplikasi Pencarian & Booking Kost
+# Kost.In — Aplikasi Pencarian & Booking Kost
 
 **Platform pencarian, pemesanan, dan manajemen properti kost berbasis web.**  
 Dibangun menggunakan **Native PHP**, **XHTML**, **CSS Modular**, dan **JavaScript** tanpa framework eksternal.
