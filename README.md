@@ -1,168 +1,190 @@
-<img width="436" height="142" alt="Web Dasar" src="https://github.com/user-attachments/assets/e6c9bd50-c756-48eb-af49-9b369366c1a4" />
+<div align="center">
 
-https://kostinpwdtubes.great-site.net/
-# Kost.In — Aplikasi Pencarian & Booking Kost
+<img width="436" height="142" alt="Kost.In Logo" src="https://github.com/user-attachments/assets/e6c9bd50-c756-48eb-af49-9b369366c1a4" />
 
-Aplikasi web **Kost.In** 
-Backend **PHP murni**, antarmuka **XHTML**, **CSS**, dan **JavaScript**
+# 🏠 Kost.In — Aplikasi Pencarian & Booking Kost
 
-## Kebutuhan
+**Platform pencarian, pemesanan, dan manajemen properti kost berbasis web.**  
+Dibangun menggunakan **Native PHP**, **XHTML**, **CSS Modular**, dan **JavaScript** tanpa framework eksternal.
 
-- PHP 7.4 dengan ekstensi `pdo_mysql`, `mbstring`, dan `fileinfo`.
-- MySQL 5.7+.
-- Apache (XAMPP).
-- Browser modern dengan dukungan JavaScript dan Geolocation.
-- Koneksi internet saat memakai peta interaktif (Leaflet dan tile OpenStreetMap).
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Kunjungi_Situs-2ea44f?style=for-the-badge)](https://kostinpwdtubes.great-site.net/)
+![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-5.7+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![XHTML](https://img.shields.io/badge/XHTML-1.0_Strict-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-Modular-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## Akun Demo
+[🌐 Live Demo](#-live-demo) • [⚙️ Kebutuhan Sistem](#%EF%B8%8F-kebutuhan-sistem) • [🔑 Akun Demo](#-akun-demo) • [✨ Fitur Utama](#-fitur-utama) • [📁 Struktur Folder](#-struktur-folder)
 
-| Peran | Email | Password |
-| --- | --- | --- |
-| Admin | `admin@kostin.id` | `password` |
-| Pemilik | `sari@email.com` | `password` |
-| Pemilik | `hendra@email.com` | `password` |
-| Pencari | `diptuy@email.com` | `password` |
-| Pencari | `risky@email.com` | `password` |
+</div>
 
-Halaman login juga menyediakan tombol pintas **Admin**, **Pemilik**, dan **Pencari** untuk mengisi kredensial demo.
+---
 
-## Fitur Utama
+## 🌐 Live Demo
 
-### Autentikasi & Akun
-- Registrasi dengan pilihan peran **Pencari Kost** atau **Pemilik Kost**.
-- Deteksi duplikat **username** dan **email** secara langsung saat mengisi form.
-- Password disimpan menggunakan dan diverifikasi.
-- Login menggunakan email **atau** username, opsi *Remember Me*, dan logout aman.
-- Halaman lupa password berisi panduan menghubungi admin.
-- Proteksi halaman berdasarkan peran: `pencari`, `pemilik`, `admin`.
+Aplikasi dapat diakses dan diuji langsung melalui tautan berikut:  
+👉 **[https://kostinpwdtubes.great-site.net/](https://kostinpwdtubes.great-site.net/)**
 
-### Profil
-- Melihat dan memperbarui nama, username, email, serta nomor telepon.
-- Validasi keunikan username/email saat memperbarui profil.
-- Menambah, mengganti, dan menghapus **foto profil** (JPG/PNG/WEBP, maks. 2 MB).
-- Mengganti password dengan verifikasi password lama.
+---
 
-### Pencarian & Booking
-- Pencarian kost dengan filter harga, tipe, fasilitas, kota, dan ketersediaan kamar.
-- Pengurutan berdasarkan popularitas, harga, dan **jarak terdekat**.
-- **Geolokasi**: tombol "Gunakan lokasi saya" memakai `navigator.geolocation`,
-  lalu menghitung jarak dengan rumus Haversine dan mengurutkan hasil terdekat.
-- Peta lokasi memakai **OpenStreetMap embed**.
-- Detail kost: galeri foto/ilustrasi, fasilitas, deskripsi, peta, dan ulasan.
-- Favorit per akun dengan tombol hati.
-- Booking dengan perhitungan total otomatis (harga × durasi + biaya layanan),
-  pengurangan kamar tersedia secara transaksional, dan kode booking unik.
-- Halaman pesanan pencari: status, rincian, dan pembatalan booking.
+## ⚙️ Kebutuhan Sistem
 
-### Panel Pemilik
-- Dashboard statistik: jumlah kost, kamar tersedia, booking baru, pendapatan.
-- Grafik pendapatan 6 bulan dan pendapatan per kost (CSS bar/progress chart).
-- **CRUD Kost**: tambah, lihat, edit, hapus listing. unggah hingga 5 foto per kost
-  pilih titik lokasi dengan klik/geser pin pada peta atau input koordinat manual, serta opsi gunakan geolokasi. status verifikasi admin.
-- Booking masuk: konfirmasi pembayaran, tolak, atau tandai selesai.
-- Ulasan: melihat, membalas, dan melaporkan ulasan ke admin.
+Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi spesifikasi berikut sebelum menjalankan proyek:
 
-### Panel Admin
-- Dashboard ringkasan platform, grafik booking 6 bulan, dan log aktivitas.
-- **Verifikasi kost**: setujui/tolak pengajuan dengan catatan admin.
-- **CRUD Pengguna**: tambah, ubah, aktif/nonaktifkan, dan hapus pengguna.
-- **Moderasi ulasan**: sembunyikan, tampilkan, hapus, atau abaikan laporan.
-- **Pengaturan aplikasi**: nama situs, email/telepon kontak, alamat, biaya layanan,
-  dan teks tentang aplikasi.
+- **PHP 7.4+** dengan ekstensi aktif: `pdo_mysql`, `mbstring`, dan `fileinfo`.
+- **MySQL 5.7+** atau **MariaDB**.
+- **Apache Web Server** (XAMPP).
+- **Browser modern** dengan dukungan JavaScript ES6+ dan API Geolocation.
+- **Koneksi internet** untuk memuat peta interaktif (Leaflet.js & tile OpenStreetMap).
 
-## Struktur Folder
+> [!IMPORTANT]
+> Pastikan direktori `uploads/avatars/`, `uploads/kost/`, dan `uploads/bukti/` memiliki izin tulis (*write permission*) oleh server web, dengan batas ukuran unggahan maksimal **2 MB per file**.
 
-```
+---
+
+## 🔑 Akun Demo
+
+Gunakan kredensial berikut untuk menguji alur aplikasi sesuai masing-masing peran (*role*):
+
+| Peran | Email | Password | Hak Akses Utama |
+| :--- | :--- | :--- | :--- |
+| 🛡️ **Admin** | `admin@kostin.id` | `password` | Verifikasi listing kost, manajemen pengguna, moderasi ulasan |
+| 🏢 **Pemilik** | `sari@email.com` | `password` | Kelola unit kost, konfirmasi booking, laporan pendapatan |
+| 🏢 **Pemilik** | `hendra@email.com` | `password` | Kelola unit kost, konfirmasi booking, laporan pendapatan |
+| 🔍 **Pencari** | `diptuy@email.com` | `password` | Cari kost terdekat, simpan favorit, ajukan booking |
+| 🔍 **Pencari** | `risky@email.com` | `password` | Cari kost terdekat, simpan favorit, ajukan booking |
+
+> [!TIP]
+> Halaman login sudah dilengkapi **tombol pintas sekali klik** (**Admin**, **Pemilik**, dan **Pencari**) untuk mengisi form kredensial demo secara otomatis.
+
+---
+
+## ✨ Fitur Utama
+
+### 🔐 Autentikasi & Keamanan Akun
+- **Registrasi Multi-Peran:** Pilihan mendaftar sebagai **Pencari Kost** atau **Pemilik Kost**.
+- **Validasi Real-Time:** Deteksi duplikat *username* dan *email* secara langsung saat pengguna mengetik di formulir.
+- **Keamanan Password:** Penyimpanan dan verifikasi kata sandi terenkripsi (*password hashing*).
+- **Login Fleksibel:** Masuk menggunakan *email* atau *username*, dilengkapi fitur *Remember Me* dan *logout* aman.
+- **Role-Based Access Control (RBAC):** Proteksi rute halaman ketat berdasarkan peran (`pencari`, `pemilik`, `admin`).
+
+### 👤 Manajemen Profil
+- Pembaruan biodata (nama, username, email, nomor telepon) dengan pengecekan keunikan data.
+- **Crop & Upload Foto Profil:** Mendukung format `JPG`, `PNG`, dan `WEBP` (maks. 2 MB) lengkap dengan fitur hapus foto.
+- Ganti password dengan verifikasi kata sandi lama.
+
+### 🗺️ Pencarian, Geolokasi & Booking
+- **Filter Lengkap:** Penyaringan kost berdasarkan rentang harga, tipe kost, fasilitas, kota, dan ketersediaan kamar.
+- **Geolokasi & Rumus Haversine:** Tombol *"Gunakan lokasi saya"* memanfaatkan `navigator.geolocation` untuk menghitung jarak aktual dan mengurutkan kost terdekat.
+- **Peta Interaktif:** Integrasi **OpenStreetMap** untuk visualisasi titik lokasi properti.
+- **Detail & Favorit:** Galeri foto/ilustrasi (minimal 5 slide), daftar fasilitas, ulasan penghuni, serta simpan daftar kost favorit.
+- **Sistem Booking Transaksional:** Kalkulasi total biaya otomatis (`harga × durasi + biaya layanan`), pengurangan stok kamar aman via transaksi database, serta pembuatan kode booking dan **E-Invoice** cetak.
+- **Sinkronisasi Status Real-Time:** Halaman *Pesanan Saya* melakukan pengecekan status otomatis setiap **15 detik** tanpa perlu *reload* manual.
+
+### 🏢 Panel Pemilik Kost
+- **Dashboard Analitik:** Ringkasan total properti, kamar tersedia, pesanan baru, serta grafik pendapatan 6 bulan terakhir (berbasis waktu pembayaran/verifikasi).
+- **CRUD Properti & Photo Cropper:** Kelola hingga 5 foto per kost dengan fitur *drag & drop*, *zoom slider*, dan *crop* interaktif sebelum disimpan.
+- **Pinpoint Lokasi:** Tentukan koordinat kost dengan mengklik/menggeser pin pada peta, input manual, atau deteksi GPS.
+- **Manajemen Pesanan & Ulasan:** Konfirmasi pembayaran, tolak pesanan, tandai selesai, serta balas atau laporkan ulasan.
+
+### 🛡️ Panel Administrator
+- **Ringkasan Platform:** Statistik global, grafik tren booking 6 bulan, dan catatan aktivitas sistem (*activity log*).
+- **Verifikasi Listing:** Tinjau pengajuan kost baru dari pemilik dan berikan keputusan (Setujui/Tolak) beserta catatan.
+- **Manajemen Pengguna & Moderasi:** CRUD akun pengguna, aktivasi/nonaktifkan akun, serta moderasi laporan ulasan.
+- **Pengaturan Situs:** Konfigurasi nama aplikasi, kontak resmi, alamat, persentase/nominal biaya layanan, dan halaman *Tentang Kami*.
+
+---
+
+## 🧪 Alur Uji Cepat (*Quick Test Flow*)
+
+1. **Alur Pencari:** Buka Beranda → Cari Kost (uji filter & geolokasi) → Buka Detail → Ajukan Booking (login sebagai **Pencari**).
+2. **Alur Validasi:** Buka halaman Daftar → Masukkan *username* atau *email* yang sudah terdaftar untuk menguji peringatan error langsung.
+3. **Alur Pemilik:** Login sebagai **Pemilik** → Tambah Kost Baru → Pilih titik koordinat di peta → Unggah & *crop* foto → Simpan.
+4. **Alur Admin:** Login sebagai **Admin** → Masuk ke menu Verifikasi untuk menyetujui kost baru → Uji moderasi ulasan & kelola pengguna.
+5. **Alur Sinkronisasi:** Pantau pembaruan status booking pada menu **Pesanan Saya** dan **Favorit** di akun **Pencari**.
+
+---
+
+## 📁 Struktur Folder
+
+Klik bagian di bawah ini untuk melihat susunan lengkap direktori dan arsitektur file proyek:
+
+<details>
+<summary><b>📂 Klik untuk membuka struktur direktori <code>final/</code></b></summary>
+
+```text
 final/
-├── config.php                                       # Konfigurasi database & aplikasi
-├── functions.php                                    # Helper inti, auth, upload, render kartu
-├── database.sql                                     # Skema + data demo
-├── header.php / footer.php                          # Layout publik (XHTML)
-├── dash-header.php / dash-footer.php                # Layout dashboard admin & pemilik
-├── index.php                                        # Beranda
-├── cari.php                                         # Pencarian + filter + geolokasi
-├── detail.php                                       # Detail kost, peta, ulasan
-├── booking.php                                      # Form booking
-├── sukses.php                                       # Konfirmasi booking berhasil
-├── favorit.php                                      # Daftar favorit
+├── config.php                        # Konfigurasi database & konstanta aplikasi
+├── functions.php                     # Helper inti, autentikasi, upload, render komponen
+├── database.sql                      # Skema database & data awal (seeder demo)
+├── header.php / footer.php           # Layout halaman publik (XHTML)
+├── dash-header.php / dash-footer.php # Layout dashboard Admin & Pemilik
+│
+├── index.php                         # Halaman Beranda
+├── cari.php                          # Pencarian, filter & geolokasi Haversine
+├── detail.php                        # Detail properti, galeri, peta & ulasan
+├── booking.php                       # Formulir pengajuan sewa kamar
+├── sukses.php                        # Halaman konfirmasi booking & invoice
+├── favorit.php                       # Daftar kost favorit pengguna
+├── pesanan.php                       # Riwayat & status pesanan penyewa
+├── profil.php                        # Pengaturan profil, avatar & password
 ├── login.php / daftar.php / logout.php / lupa.php
-├── profil.php                                       # Profil + foto + password
-├── pesanan.php                                      # Pesanan pencari
-├── check.php                                        # cek username/email
-├── fav.php                                          # favorit
-├── admin.php
-├── admin-verifikasi.php
-├── admin-pengguna.php
-├── admin-ulasan.php
-├── admin-pengaturan.php
-├── pemilik.php
-├── kost-saya.php
-├── kost-form.php
-├── booking-masuk.php
-├── ulasan.php
-├── css-links.php                                     # Daftar <link> stylesheet (urutan penting!)
-├── css/                                              # CSS dipecah per bagian (dimuat berurutan 01 → 19)
-│   ├── 01-base.css                                   # Variabel :root, reset, tipografi dasar
-│   ├── 02-komponen-umum.css                          # Tombol, logo, avatar, navigasi, flash, toast
-│   ├── 03-beranda.css                                # Hero, ilustrasi kamar, kategori, kartu kost, "kenapa"
-│   ├── 04-footer-form.css                            # Footer, form dasar, chip
-│   ├── 05-cari-detail.css                            # Pencarian, breadcrumb, halaman detail
-│   ├── 06-booking-auth.css                           # Booking, sukses, login/daftar
-│   ├── 07-panel-tabel.css                            # Panel & profil, tabel, badge
-│   ├── 08-dashboard.css                              # Dashboard, tab, panel dashboard, form kost
-│   ├── 09-responsif.css                              # Media query utama + animasi masuk
-│   ├── 10-notif-modal.css                            # Lonceng notifikasi, modal flash
-│   ├── 11-beranda-lanjutan.css                       # Slider, showcase, statistik, langkah, CTA, filter harga
-│   ├── 12-detail-lanjutan.css                        # Galeri detail, kartu pemilik
-│   ├── 13-pesanan.css                                # Halaman pesanan
-│   ├── 14-upload-aksi.css                            # Crop foto, upload, aksi booking pemilik
-│   ├── 15-notif-sukses.css                           # Halaman notifikasi, sukses booking
-│   ├── 16-tentang.css                                # Tentang Kami
-│   ├── 17-invoice.css                                # E-Invoice / cetak
-│   ├── 18-responsif-lanjutan.css                     # Media query komponen baru
-│   └── 19-peta.css                                   # Peta interaktif & tombol lokasi
-├── js/
-│   ├── 00-core.js             # Helper bersama (WAJIB dimuat pertama), diekspor lewat window.KostIn
-│   ├── 01-navigasi.js         # Menu navigasi mobile
-│   ├── 02-favorit-filter.js   # Favorit dan filter mobile
-│   ├── 03-validasi-form.js    # Cek username/email unik, kekuatan password
-│   ├── 04-foto-profil.js      # Nama berkas, crop foto profil
-│   ├── 05-upload-kost.js      # Drag & drop, pratinjau/crop foto kost
-│   ├── 06-modal-flash.js      # Modal sukses/gagal
-│   ├── 07-lokasi.js           # Peta pilih titik, geolokasi, pemilih lokasi
-│   ├── 08-form-booking.js     # Kalkulasi booking, format ribuan, peringatan form
-│   ├── 09-slider-hero.js      # Slider hero beranda
-│   ├── 10-galeri.js           # Galeri detail dan lightbox
-│   ├── 11-status-booking.js   # Hitung mundur dan sinkronisasi status booking
-│   ├── 12-efek-masuk.js       # Efek masuk halus
-│   └── invoice-print.js
-└── uploads/
-│   ├── avatars/
-│   └── kost/
-├── xhtml/
-    └── tentang-isi.xhtml/
-```
-
-
-## Alur Uji Cepat
-
-1. Buka beranda → cari kost → buka detail → booking (login sebagai pencari).
-2. Daftar akun baru dan coba isi username/email yang sudah dipakai untuk melihat error handling.
-3. Login sebagai pemilik → tambah kost → atur lokasi → unggah foto → tunggu verifikasi.
-4. Login sebagai admin → setujui kost → kelola pengguna dan moderasi ulasan.
-5. Login sebagai pencari → cek Pesanan dan Favorit.
-
-
-## Penyempurnaan lanjutan
-
-Versi ini mempertahankan struktur project awal dan menambahkan/menyempurnakan:
-- Crop foto kost sebelum disimpan: pengguna dapat mengatur pembesaran melalui slider dan menggeser posisi foto. Hasil crop disimpan sebagai foto galeri.
-- Preview foto menampilkan nama file dan hasil penyesuaian sebelum form disimpan.
-- Status booking pada halaman Pesanan Saya diperiksa berkala setiap 15 detik. Jika status berubah dari sisi pemilik, halaman penyewa akan diperbarui otomatis.
-- Pendapatan dashboard pemilik dihitung berdasarkan waktu pembayaran/verifikasi (fallback ke waktu konfirmasi atau pembuatan untuk data lama), bukan hanya waktu pengajuan booking.
-- Validasi stok kamar tetap dilakukan dalam transaksi database ketika booking disetujui, dibatalkan, atau diselesaikan.
-
-Catatan:
-- Galeri detail kost menampilkan minimal lima slide. Jika pemilik belum mengunggah lima foto asli, slot sisanya memakai ilustrasi bawaan agar navigasi galeri tetap berfungsi.
-- Pastikan folder `uploads/kost` dan `uploads/bukti` dapat ditulisi oleh server web.
-- Batas ukuran berkas foto tetap 2 MB per file.
+├── check.php / fav.php               # Endpoint AJAX cek duplikat & toggle favorit
+│
+├── admin.php                         # Dashboard utama Admin
+├── admin-verifikasi.php              # Moderasi & persetujuan listing kost
+├── admin-pengguna.php                # Manajemen data & status pengguna
+├── admin-ulasan.php                  # Moderasi ulasan yang dilaporkan
+├── admin-pengaturan.php              # Konfigurasi sistem & biaya layanan
+│
+├── pemilik.php                       # Dashboard statistik & grafik Pemilik
+├── kost-saya.php                     # Daftar properti milik Pemilik
+├── kost-form.php                     # Form tambah/edit kost & crop foto
+├── booking-masuk.php                 # Verifikasi pembayaran & status pesanan masuk
+├── ulasan.php                        # Daftar ulasan & fitur balas ulasan
+│
+├── css-links.php                     # Loader urutan stylesheet (01 → 19)
+├── css/                              # Stylesheet modular berdasarkan halaman & komponen
+│   ├── 01-base.css                   # Variabel :root, reset & tipografi
+│   ├── 02-komponen-umum.css          # Tombol, navbar, avatar, badge & toast
+│   ├── 03-beranda.css                # Hero section, kategori & kartu kost
+│   ├── 04-footer-form.css            # Footer, elemen form & filter chips
+│   ├── 05-cari-detail.css            # Halaman pencarian, breadcrumb & detail
+│   ├── 06-booking-auth.css           # Halaman booking, login & registrasi
+│   ├── 07-panel-tabel.css            # Tabel data, profil & komponen panel
+│   ├── 08-dashboard.css              # Layout dashboard, grafik CSS & form properti
+│   ├── 09-responsif.css              # Breakpoint responsif utama
+│   ├── 10-notif-modal.css            # Lonceng notifikasi & modal konfirmasi
+│   ├── 11-beranda-lanjutan.css       # Slider hero, statistik & CTA
+│   ├── 12-detail-lanjutan.css        # Lightbox galeri & kartu profil pemilik
+│   ├── 13-pesanan.css                # Tampilan kartu pesanan penyewa
+│   ├── 14-upload-aksi.css            # Antarmuka crop foto & tombol aksi
+│   ├── 15-notif-sukses.css           # Halaman notifikasi & sukses transaksi
+│   ├── 16-tentang.css                # Halaman Tentang Kami
+│   ├── 17-invoice.css                # Desain cetak E-Invoice
+│   ├── 18-responsif-lanjutan.css     # Penyesuaian responsif komponen tambahan
+│   └── 19-peta.css                   # Styling kontainer peta interaktif
+│
+├── js/                               # Modul JavaScript terstruktur
+│   ├── 00-core.js                    # Utilitas inti (window.KostIn) — dimuat pertama
+│   ├── 01-navigasi.js                # Toggle menu navigasi mobile
+│   ├── 02-favorit-filter.js          # Aksi favorit AJAX & drawer filter
+│   ├── 03-validasi-form.js           # Pengecekan ketersediaan username/email
+│   ├── 04-foto-profil.js             # Pratinjau & crop foto profil
+│   ├── 05-upload-kost.js             # Drag-and-drop & cropper foto kost
+│   ├── 06-modal-flash.js             # Pengendali pop-up notifikasi sukses/gagal
+│   ├── 07-lokasi.js                  # Integrasi peta Leaflet & geolokasi GPS
+│   ├── 08-form-booking.js            # Kalkulator harga sewa & format ribuan
+│   ├── 09-slider-hero.js             # Kontrol carousel hero beranda
+│   ├── 10-galeri.js                  # Navigasi galeri & modal lightbox
+│   ├── 11-status-booking.js          # Polling status pesanan otomatis (15 detik)
+│   ├── 12-efek-masuk.js              # Animasi transisi elemen saat scroll
+│   └── invoice-print.js              # Handler cetak dokumen invoice
+│
+├── uploads/                          # Direktori penyimpanan media unggahan
+│   ├── avatars/                      # Foto profil pengguna
+│   ├── kost/                         # Foto galeri properti kost
+│   └── bukti/                        # Bukti pembayaran booking
+│
+└── xhtml/
+    └── tentang-isi.xhtml             # Konten statis halaman Tentang Kami
