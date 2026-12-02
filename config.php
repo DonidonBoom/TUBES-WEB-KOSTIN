@@ -2,7 +2,6 @@
 /**
  * Konfigurasi Aplikasi Kost.In
  * ------------------------------------------------------------
- * Sesuaikan dengan server MySQL / XAMPP Anda.
  */
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'kostin');
@@ -16,6 +15,5 @@ define('BIAYA_LAYANAN', 50000);             // biaya layanan default per booking
 define('UPLOAD_DIR', __DIR__ . '/uploads'); // folder penyimpanan foto
 define('MAX_UPLOAD_SIZE', 2 * 1024 * 1024); // maksimal 2 MB per foto
 
-// Biasanya tidak perlu diisi. Isi manual jika aplikasi berada di subfolder
-// dan deteksi otomatis BASE_URL tidak sesuai, contoh: '/final'
+// deteksi otomatis BASE_URL tidak sesuai, contoh: '/final'
 // define('BASE_URL', '/final');
