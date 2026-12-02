@@ -38,7 +38,7 @@ Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi s
 - **Koneksi internet** untuk memuat peta interaktif (Leaflet.js & tile OpenStreetMap).
 
 > [!IMPORTANT]
-> Pastikan direktori `uploads/avatars/`, `uploads/kost/`, dan `uploads/bukti/` memiliki izin tulis (*write permission*) oleh server web, dengan batas ukuran unggahan maksimal **2 MB per file**.
+> Pastikan file foto dengan batas ukuran unggahan maksimal **2 MB per file**.
 
 ---
 
