@@ -29,16 +29,16 @@ Aplikasi dapat diakses dan diuji langsung melalui tautan berikut:
 
 ## ⚙️ Kebutuhan Sistem
 
-Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi spesifikasi berikut sebelum menjalankan proyek:
+Lingkungan server lokal menggunakan **XAMPP**, sehingga sebelum menjalankan proyek harus memenuhi spesifikasi berikut :
 
 - **PHP 7.4+** dengan ekstensi aktif: `pdo_mysql`, `mbstring`, dan `fileinfo`.
-- **MySQL 5.7+** atau **MariaDB**.
+- **MySQL 5.7+**.
 - **Apache Web Server** (XAMPP).
 - **Browser modern** dengan dukungan JavaScript ES6+ dan API Geolocation.
 - **Koneksi internet** untuk memuat peta interaktif (Leaflet.js & tile OpenStreetMap).
 
 > [!IMPORTANT]
-> Pastikan direktori `uploads/avatars/`, `uploads/kost/`, dan `uploads/bukti/` memiliki izin tulis (*write permission*) oleh server web, dengan batas ukuran unggahan maksimal **2 MB per file**.
+> Pastikan file dengan batas ukuran unggahan maksimal **2 MB per file**.
 
 ---
 
