@@ -29,7 +29,7 @@ Aplikasi dapat diakses dan diuji langsung melalui tautan berikut:
 
 ## ⚙️ Kebutuhan Sistem
 
-Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi spesifikasi berikut sebelum menjalankan proyek:
+Lingkungan server lokal kami adalah **XAMPP** dan memenuhi spesifikasi berikut untuk menjalankan proyek:
 
 - **PHP 7.4+** dengan ekstensi aktif: `pdo_mysql`, `mbstring`, dan `fileinfo`.
 - **MySQL 5.7+**.
