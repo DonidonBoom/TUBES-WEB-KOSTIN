@@ -1,7 +1,7 @@
 # Kost.In — Aplikasi Pencarian & Booking Kost
 
 Aplikasi web **Kost.In** 
-Backend **PHP murni**, antarmuka **XHTML 1.0 Transitional**, **CSS**, dan **JavaScript**
+Backend **PHP murni**, antarmuka **XHTML**, **CSS**, dan **JavaScript**
 
 ## Kebutuhan
 
