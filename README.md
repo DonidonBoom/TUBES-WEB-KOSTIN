@@ -32,7 +32,7 @@ Aplikasi dapat diakses dan diuji langsung melalui tautan berikut:
 Pastikan lingkungan server lokal (seperti **XAMPP** atau **Laragon**) memenuhi spesifikasi berikut sebelum menjalankan proyek:
 
 - **PHP 7.4+** dengan ekstensi aktif: `pdo_mysql`, `mbstring`, dan `fileinfo`.
-- **MySQL 5.7+** atau **MariaDB**.
+- **MySQL 5.7+**.
 - **Apache Web Server** (XAMPP).
 - **Browser modern** dengan dukungan JavaScript ES6+ dan API Geolocation.
 - **Koneksi internet** untuk memuat peta interaktif (Leaflet.js & tile OpenStreetMap).
